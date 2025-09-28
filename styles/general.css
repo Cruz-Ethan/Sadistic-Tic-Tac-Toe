@@ -1,0 +1,31 @@
+:root {
+    --bg-dark: hsl(210, 10%, 0%);
+    --bg-med: hsl(210, 10%, 5%);
+    --bg-light: hsl(210, 10%, 10%);
+
+    --text-normal: hsl(210, 10%, 90%);
+    --text-dimmed: hsl(210, 10%, 75%);
+
+    --highlight-1: hsl(210, 80%, 50%);
+    --highlight-2: hsl(0, 80%, 50%);
+    --highlight-3: hsl(260, 60%, 40%);
+
+    font-family: Arial;
+    font-size: 2.4vw;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background-color: var(--bg-dark);
+    color: var(--text-normal);
+}
+
+@media(max-width: 700px) {
+    :root {
+        font-size: 4vw;
+    }
+}
